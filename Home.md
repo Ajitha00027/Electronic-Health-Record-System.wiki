@@ -26,8 +26,7 @@ It supports time-based clinical data, enabling doctors to track conditions, trea
 * The following tables are used to store demographic and identity details.
 
 ***
-## Patient
-# Patient Table
+# Patient 
 
 | Field Name      | Data Type      | Description                | 
 |-----------------|----------------|----------------------------|
@@ -38,5 +37,16 @@ It supports time-based clinical data, enabling doctors to track conditions, trea
 | phone           | VARCHAR(15)    | Contact number             | 
 | created_at      | TIMESTAMP      | Record creation date       | 
 
+***
+# Visit Table
 
+Tracks each hospital or clinic visit.
 
+| Field Name    | Data Type        | Description              | Sample Data               |
+|---------------|------------------|--------------------------|---------------------------|
+| visit_id      | INT (PK)         | Unique visit identifier  | 5001                      |
+| patient_id    | INT (FK)         | Linked patient           | 101                       |
+| visit_date    | DATE             | Date of visit            | 2024-12-15                |
+| doctor_name   | VARCHAR(100)     | Consulting doctor        | Dr. Sharma                |
+| visit_reason  | VARCHAR(255)     | Reason for visit         | Fever & headache          |
+| notes         | TEXT             | Doctor notes             | Suspected viral infection |
