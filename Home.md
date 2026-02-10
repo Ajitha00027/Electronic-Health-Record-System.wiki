@@ -42,14 +42,31 @@ It supports time-based clinical data, enabling doctors to track conditions, trea
 
 * The following table is used to Tracks each hospital or clinic visit.
 
-| Field Name    | Data Type        | Description              | Sample Data               |
-|---------------|------------------|--------------------------|---------------------------|
-| visit_id      | INT (PK)         | Unique visit identifier  | 5001                      |
-| patient_id    | INT (FK)         | Linked patient           | 101                       |
-| visit_date    | DATE             | Date of visit            | 2024-12-15                |
-| doctor_name   | VARCHAR(100)     | Consulting doctor        | Dr. Sharma                |
-| visit_reason  | VARCHAR(255)     | Reason for visit         | Fever & headache          |
-| notes         | TEXT             | Doctor notes             | Suspected viral infection |
+| Field Name    | Data Type        | Description              |
+|---------------|------------------|--------------------------|
+| visit_id      | INT (PK)         | Unique visit identifier  | 
+| patient_id    | INT (FK)         | Linked patient           | 
+| visit_date    | DATE             | Date of visit            | 
+| doctor_name   | VARCHAR(100)     | Consulting doctor        | 
+| visit_reason  | VARCHAR(255)     | Reason for visit         | 
+| notes         | TEXT             | Doctor notes             | 
 
 
 ***
+
+# Clinical_Record 
+
+* The following table is used to Stores diagnoses, prescriptions, allergies, and test results (time-based).
+
+| Field Name    | Data Type        | Description               | 
+|---------------|------------------|---------------------------|
+| record_id     | INT (PK)         | Clinical record ID        | 
+| visit_id      | INT (FK)         | Associated visit          | 
+| diagnosis     | VARCHAR(255)     | Diagnosed condition       | 
+| prescription  | TEXT             | Prescribed medicines      | 
+| allergies     | VARCHAR(255)     | Known allergies           | 
+| test_results  | TEXT             | Lab results summary       | 
+| record_date   | TIMESTAMP        | Entry date                | 
+
+***
+
