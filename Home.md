@@ -69,4 +69,32 @@ It supports time-based clinical data, enabling doctors to track conditions, trea
 | record_date   | TIMESTAMP        | Entry date                | 
 
 ***
+## Sample data:
 
+***
+
+
+# Patient Table 
+
+| patient_id | full_name  | gender | date_of_birth | phone       | created_at           |
+|------------|------------|--------|---------------|-------------|----------------------|
+| 101        | Ajitha T   | Female | 2000-08-12    | 9876543210  | 2024-01-10 09:30     |
+| 102        | Rahul K    | Male   | 1990-03-25    | 9123456789  | 2024-02-05 14:20     |
+
+***
+# Visit Table 
+
+| visit_id | patient_id | visit_date | doctor_name | visit_reason        | notes                       |
+|----------|------------|------------|-------------|---------------------|-----------------------------|
+| 5001     | 101        | 2024-12-15 | Dr. Sathya  | Fever & headache    | Suspected viral infection   |
+| 5002     | 102        | 2024-12-20 | Dr. Madhu   | Routine check-up    | Patient stable and healthy  |
+
+***
+# Clinical_Record Table
+
+| record_id | visit_id | diagnosis     | prescription        | allergies    | test_results     | record_date           |
+|-----------|----------|---------------|---------------------|--------------|------------------|-----------------------|
+| 9001      | 5001     | Viral Fever   | Paracetamol 500mg   | Penicillin   | CBC – Normal     | 2024-12-15 11:45      |
+| 9002      | 5002     | General Check | Multivitamins       | None         | BP – Normal      | 2024-12-20 10:30      |
+
+***
