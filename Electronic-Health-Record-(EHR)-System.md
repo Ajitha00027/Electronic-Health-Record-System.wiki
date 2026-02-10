@@ -1,4 +1,3 @@
-# Electronic Health Record (EHR) System
 
 ***
 
