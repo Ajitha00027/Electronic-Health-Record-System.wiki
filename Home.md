@@ -23,7 +23,7 @@ It supports time-based clinical data, enabling doctors to track conditions, trea
 
 ## Database Schema: 
 ***
-* The following tables are used to store demographic and identity details.
+* The following table is used to store demographic and identity details.
 
 ***
 # Patient 
@@ -38,9 +38,9 @@ It supports time-based clinical data, enabling doctors to track conditions, trea
 | created_at      | TIMESTAMP      | Record creation date       | 
 
 ***
-# Visit Table
+# Visit 
 
-Tracks each hospital or clinic visit.
+* The following table is used to Tracks each hospital or clinic visit.
 
 | Field Name    | Data Type        | Description              | Sample Data               |
 |---------------|------------------|--------------------------|---------------------------|
@@ -50,3 +50,6 @@ Tracks each hospital or clinic visit.
 | doctor_name   | VARCHAR(100)     | Consulting doctor        | Dr. Sharma                |
 | visit_reason  | VARCHAR(255)     | Reason for visit         | Fever & headache          |
 | notes         | TEXT             | Doctor notes             | Suspected viral infection |
+
+
+***
