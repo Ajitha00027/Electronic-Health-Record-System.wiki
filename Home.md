@@ -26,7 +26,7 @@ It supports time-based clinical data, enabling doctors to track conditions, trea
 * The following table is used to store demographic and identity details.
 
 ***
-# Patient 
+##  Patient 
 
 | Field Name      | Data Type      | Description                | 
 |-----------------|----------------|----------------------------|
@@ -38,7 +38,7 @@ It supports time-based clinical data, enabling doctors to track conditions, trea
 | created_at      | TIMESTAMP      | Record creation date       | 
 
 ***
-# Visit 
+##  Visit 
 
 * The following table is used to Tracks each hospital or clinic visit.
 
@@ -54,7 +54,7 @@ It supports time-based clinical data, enabling doctors to track conditions, trea
 
 ***
 
-# Clinical_Record 
+##  Clinical_Record 
 
 * The following table is used to Stores diagnoses, prescriptions, allergies, and test results (time-based).
 
@@ -74,7 +74,7 @@ It supports time-based clinical data, enabling doctors to track conditions, trea
 ***
 
 
-# Patient Table 
+##   Patient Table 
 
 | patient_id | full_name  | gender | date_of_birth | phone       | created_at           |
 |------------|------------|--------|---------------|-------------|----------------------|
@@ -82,7 +82,7 @@ It supports time-based clinical data, enabling doctors to track conditions, trea
 | 102        | Rahul K    | Male   | 1990-03-25    | 9123456789  | 2024-02-05 14:20     |
 
 ***
-# Visit Table 
+##  Visit Table 
 
 | visit_id | patient_id | visit_date | doctor_name | visit_reason        | notes                       |
 |----------|------------|------------|-------------|---------------------|-----------------------------|
@@ -90,7 +90,7 @@ It supports time-based clinical data, enabling doctors to track conditions, trea
 | 5002     | 102        | 2024-12-20 | Dr. Madhu   | Routine check-up    | Patient stable and healthy  |
 
 ***
-# Clinical_Record Table
+##  Clinical_Record Table
 
 | record_id | visit_id | diagnosis     | prescription        | allergies    | test_results     | record_date           |
 |-----------|----------|---------------|---------------------|--------------|------------------|-----------------------|
